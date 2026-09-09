@@ -3,7 +3,8 @@ Este proyecto es una aplicación para gestionar un parqueadero de 75 motos
 ### componentes étnicos 
 * lenguaje java
 * jk26
-*interfaz swing
+* interfaz swing
 
-desarrollado por: Michael Molaños
-Review: ING gyiovanny
+desarrollado por: Michael Bolaños
+
+Asesorado por: MS Giovanny  Briceño
