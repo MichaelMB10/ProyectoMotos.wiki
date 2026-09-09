@@ -1,10 +1,6 @@
-# requerimientos
+# Requerimientos
 
-|nro|descripcion|usuario funciona|email|
-
+|Nro|Descripción|Usuario Fucional|email|
 |-|-|-|-|
-
-|RQ01|se requiere que el programa registre el ingreso de una moto identificándola con la placa, marca y numero de identificación del dueño |@vinni| VINNI@gmail.com|
-
-||||
+|RQ01|Se requiere que el programa registre el ingreso de una moto identificandola con la placa , marca , y numero de indentificación de el dueño|@vinni|vini9@gmail.com|
 ||||
